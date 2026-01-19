@@ -118,13 +118,6 @@ genai-clinical-insights/
 
 ---
 
-## Roadmap
-
-```
-![Project Roadmap]([assets/roadmap.png](https://image2url.com/r2/default/images/1768839237732-30ab83cb-0459-488d-9237-b6da7938fc3f.png))
-
----
-
 ## ⚙️ Installation & Setup
 
 ### 1️⃣ Clone or Create Project Folder
